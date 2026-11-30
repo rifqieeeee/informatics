@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Direktori Tempat Magang TI</title>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <style>
+    :root {
+      --bg: #f3faff;
+      --surface: #ffffff;
+      --ink: #173d50;
+      --heading: #17475c;
+      --muted: #526d79;
+      --line: #d4eaf1;
+      --sky: #007ec2;
+      --cyan: #09addc;
+      --cyan-line: #14a9df;
+      --gold: #ffc52d;
+      --gold-btn: #ffda54;
+      --gold-border: #edba32;
+      --gold-ink: #514000;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header: Gradasi Sky Blue - Cyan dengan garis bawah Golden Yellow */
+    header {
+      background: linear-gradient(115deg, #007ec2 0%, #09addc 58%, #41cbd8 100%);
+      color: #ffffff;
+      padding: 40px 0 64px;
+      border-bottom: 5px solid var(--gold);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(24px, 4vw, 36px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      text-shadow: 0 2px 8px rgba(0, 87, 123, 0.2);
+    }
+
+    /* Panel Filter */
+    main { padding-bottom: 64px; }
+
+    .panel {
+      margin-top: -32px;
+      background: var(--surface);
+      border: 1px solid #cde9f2;
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 8px 24px rgba(3, 122, 171, 0.08);
+    }
+
+    .grid-filter {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 12px;
+    }
+
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--heading);
+      margin-bottom: 6px;
+    }
+
+    input, select {
+      width: 100%;
+      height: 40px;
+      padding: 0 12px;
+      border: 1px solid #bcdfe9;
+      border-radius: 8px;
+      background: #ffffff;
+      color: var(--ink);
+      font: inherit;
+      font-size: 14px;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: #009fe0;
+      box-shadow: 0 0 0 3px rgba(0, 159, 224, 0.15);
+    }
+
+    .bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid #e7f3f8;
+    }
+
+    .bar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .bar select {
+      width: auto;
+      height: 34px;
+      font-size: 13px;
+      padding: 0 10px;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    button {
+      height: 34px;
+      padding: 0 14px;
+      border-radius: 8px;
+      border: 1px solid #bcdfe9;
+      background: #ffffff;
+      color: var(--ink);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button:hover:not(:disabled) {
+      background: #e6f5fb;
+    }
+
+    button:disabled {
+      opacity: 0.4;
+      cursor: default;
+    }
+
+    .btn-gold {
+      background: var(--gold-btn);
+      border-color: var(--gold-border);
+      color: var(--gold-ink);
+    }
+
+    .btn-gold:hover:not(:disabled) {
+      background: var(--gold);
+    }
+
+    /* Daftar Hasil */
+    .grid-results {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--cyan-line);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      overflow-wrap: anywhere;
+      box-shadow: 0 4px 14px rgba(0, 120, 170, 0.04);
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0, 120, 170, 0.09);
+    }
+
+    .kicker {
+      align-self: flex-start;
+      font-size: 12px;
+      font-weight: 600;
+      background: #e3f7ff;
+      color: #006b9c;
+      padding: 3px 10px;
+      border-radius: 99px;
+      margin-bottom: 10px;
+    }
+
+    .card h2 {
+      font-size: 16.5px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin: 0 0 8px;
+      color: var(--heading);
+    }
+
+    .loc {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink);
+      margin: 0 0 4px;
+    }
+
+    .addr {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+
+    .note {
+      font-size: 12.5px;
+      color: var(--muted);
+      background: #f3faff;
+      padding: 8px 10px;
+      border-radius: 6px;
+      margin: 4px 0 12px;
+    }
+
+    .card-foot {
+      margin-top: auto;
+      padding-top: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .card-foot a {
+      font-size: 13px;
+      font-weight: 600;
+      color: #0079b2;
+      text-decoration: none;
+    }
+
+    .card-foot a:hover {
+      text-decoration: underline;
+    }
+
+    .link-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      height: auto;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .link-btn:hover {
+      background: none;
+      color: var(--ink);
+      text-decoration: underline;
+    }
+
+    /* Empty / Error State */
+    .empty {
+      grid-column: 1 / -1;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .empty p {
+      margin: 0 0 14px;
+      color: var(--muted);
+    }
+
+    /* Pagination */
+    .pager {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      margin-top: 28px;
+    }
+
+    .pager button {
+      min-width: 34px;
+      padding: 0 10px;
+    }
+
+    .pager button.active {
+      background: var(--sky);
+      border-color: var(--sky);
+      color: #ffffff;
+    }
+
+    @media (max-width: 860px) {
+      .grid-filter, .grid-results { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 540px) {
+      .grid-filter, .grid-results { grid-template-columns: 1fr; }
+      header { padding: 32px 0 54px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Direktori Tempat Magang</h1>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel" aria-label="Filter pencarian">
+    <div class="grid-filter">
+      <div>
+        <label for="q">Cari instansi atau alamat</label>
+        <input id="q" type="search" placeholder="Contoh: Telkom, Surabaya">
+      </div>
+      <div>
+        <label for="prov">Provinsi</label>
+        <select id="prov"><option value="">Semua provinsi</option></select>
+      </div>
+      <div>
+        <label for="city">Kota / kabupaten</label>
+        <select id="city"><option value="">Semua lokasi</option></select>
+      </div>
+      <div>
+        <label for="kind">Jenis instansi</label>
+        <select id="kind"><option value="">Semua jenis</option></select>
+      </div>
+    </div>
+
+    <div class="bar">
+      <span id="count" class="muted" aria-live="polite">Memuat data...</span>
+      <div class="bar-right">
+        <select id="sort" aria-label="Urutkan">
+          <option value="az">Urutkan: A – Z</option>
+          <option value="za">Urutkan: Z – A</option>
+          <option value="freq">Urutkan: Riwayat terbanyak</option>
+        </select>
+        <button id="reset" class="btn-gold" type="button">Reset filter</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="results" class="grid-results" aria-label="Daftar instansi"></section>
+  <nav id="pages" class="pager" aria-label="Halaman" hidden></nav>
+</main>
+
+<input type="file" id="fileInput" accept=".xlsx,.xls,.csv" hidden>
+
+<script>
+'use strict';
+
+const $ = id => document.getElementById(id);
+let data = [];
+let page = 1;
+const SIZE = 12;
+const FIELDS = ['id', 'nama_instansi', 'kota_kabupaten', 'provinsi', 'alamat', 'jenis_instansi', 'jumlah_entri_asal', 'catatan'];
+
+const str = v => String(v ?? '').trim();
+const norm = v => str(v).toLocaleLowerCase('id');
+const esc = s => s.replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+
+function fillSelect(id, values) {
+  const el = $(id);
+  const current = el.value;
+  const placeholder = el.options[0].text;
+  el.replaceChildren(new Option(placeholder, ''));
+  [...new Set(values.filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b, 'id'))
+    .forEach(v => el.add(new Option(v, v)));
+  el.value = [...el.options].some(o => o.value === current) ? current : '';
+}
+
+function syncCities() {
+  const prov = $('prov').value;
+  fillSelect('city', data.filter(r => !prov || r.provinsi === prov).map(r => r.kota_kabupaten));
+}
+
+function renderPager(total) {
+  const nav = $('pages');
+  if (total <= 1) {
+    nav.hidden = true;
+    return;
+  }
+  nav.hidden = false;
+  nav.replaceChildren();
+
+  const addBtn = (text, target, active = false, disabled = false) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = text;
+    if (active) b.className = 'active';
+    b.disabled = disabled;
+    if (!disabled && !active) {
+      b.onclick = () => {
+        page = target;
+        render();
+        document.querySelector('.panel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+    }
+    nav.append(b);
+  };
+
+  addBtn('‹', page - 1, false, page <= 1);
+
+  const nums = [...new Set([1, total, page - 1, page, page + 1].filter(n => n >= 1 && n <= total))].sort((a, b) => a - b);
+  let last = 0;
+  for (const n of nums) {
+    if (last && n - last > 1) {
+      const span = document.createElement('span');
+      span.className = 'muted';
+      span.textContent = '…';
+      nav.append(span);
+    }
+    addBtn(String(n), n, n === page);
+    last = n;
+  }
+
+  addBtn('›', page + 1, false, page >= total);
+}
+
+function render() {
+  const tokens = norm($('q').value).split(/\s+/).filter(Boolean);
+  const prov = $('prov').value;
+  const city = $('city').value;
+  const kind = $('kind').value;
+  const sort = $('sort').value;
+
+  const rows = data.filter(r =>
+    (!prov || r.provinsi === prov) &&
+    (!city || r.kota_kabupaten === city) &&
+    (!kind || r.jenis_instansi === kind) &&
+    tokens.every(t => r._idx.includes(t))
+  );
+
+  rows.sort((a, b) => {
+    if (sort === 'za') return b.nama_instansi.localeCompare(a.nama_instansi, 'id');
+    if (sort === 'freq') return (b._count - a._count) || a.nama_instansi.localeCompare(b.nama_instansi, 'id');
+    return a.nama_instansi.localeCompare(b.nama_instansi, 'id');
+  });
+
+  const totalPages = Math.max(1, Math.ceil(rows.length / SIZE));
+  page = Math.min(page, totalPages);
+
+  $('count').textContent = `${rows.length} dari ${data.length} instansi`;
+
+  const out = $('results');
+  out.replaceChildren();
+
+  if (!rows.length) {
+    out.innerHTML = `
+      <div class="empty">
+        <p>Tidak ada instansi yang sesuai dengan pencarian.</p>
+        <button type="button" onclick="document.getElementById('reset').click()">Atur ulang filter</button>
+      </div>`;
+    $('pages').hidden = true;
+    return;
+  }
+
+  for (const r of rows.slice((page - 1) * SIZE, page * SIZE)) {
+    const card = document.createElement('article');
+    card.className = 'card';
+
+    const loc = [r.kota_kabupaten, r.provinsi].filter(Boolean).join(', ');
+    const fullAddress = [r.nama_instansi, r.alamat, loc].filter(Boolean).join(', ');
+    const mapsUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(fullAddress + ', Indonesia');
+
+    card.innerHTML = `
+      ${r.jenis_instansi ? `<span class="kicker">${esc(r.jenis_instansi)}</span>` : ''}
+      <h2>${esc(r.nama_instansi)}</h2>
+      ${loc ? `<p class="loc">${esc(loc)}</p>` : ''}
+      ${r.alamat ? `<p class="addr">${esc(r.alamat)}</p>` : ''}
+      ${r.catatan ? `<p class="note">${esc(r.catatan)}</p>` : ''}
+      <div class="card-foot">
+        <a href="${mapsUrl}" target="_blank" rel="noopener noreferrer">Cari lokasi di Google Maps ↗</a>
+        <button type="button" class="link-btn">Salin alamat</button>
+      </div>
+    `;
+
+    const copyBtn = card.querySelector('.link-btn');
+    copyBtn.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(fullAddress);
+        copyBtn.textContent = 'Tersalin';
+        setTimeout(() => { copyBtn.textContent = 'Salin alamat'; }, 1500);
+      } catch {
+        copyBtn.textContent = 'Gagal';
+      }
+    };
+
+    out.append(card);
+  }
+
+  renderPager(totalPages);
+}
+
+function parseExcel(buffer) {
+  if (!window.XLSX) throw Error('Library pembaca Excel gagal dimuat.');
+  const wb = XLSX.read(buffer, { type: 'array' });
+  const sheet = wb.Sheets.tempat_magang || wb.Sheets[wb.SheetNames[0]];
+  const raw = XLSX.utils.sheet_to_json(sheet, { defval: '' });
+
+  if (!raw.length || !Object.hasOwn(raw[0], 'nama_instansi')) {
+    throw Error('Format file tidak valid (kolom nama_instansi tidak ditemukan).');
+  }
+
+  data = raw
+    .map(r => {
+      const item = Object.fromEntries(FIELDS.map(k => [k, str(r[k])]));
+      item._count = parseInt(item.jumlah_entri_asal, 10) || 1;
+      item._idx = norm(FIELDS.map(k => item[k]).join(' '));
+      return item;
+    })
+    .filter(r => r.nama_instansi);
+
+  fillSelect('prov', data.map(r => r.provinsi));
+  syncCities();
+  fillSelect('kind', data.map(r => r.jenis_instansi));
+  page = 1;
+  render();
+}
+
+async function init() {
+  try {
+    const res = await fetch('./tempat_magang.xlsx', { cache: 'no-store' });
+    if (!res.ok) throw Error('HTTP ' + res.status);
+    parseExcel(await res.arrayBuffer());
+  } catch {
+    $('count').textContent = 'Data belum dimuat';
+    $('results').innerHTML = `
+      <div class="empty">
+        <p>File <code>tempat_magang.xlsx</code> tidak ditemukan atau diblokir oleh akses lokal browser.</p>
+        <button type="button" class="btn-gold" onclick="document.getElementById('fileInput').click()">Pilih file Excel (.xlsx)</button>
+      </div>`;
+  }
+}
+
+let timer;
+$('q').addEventListener('input', () => {
+  clearTimeout(timer);
+  timer = setTimeout(() => { page = 1; render(); }, 150);
+});
+
+$('prov').onchange = () => { syncCities(); page = 1; render(); };
+$('city').onchange = () => { page = 1; render(); };
+$('kind').onchange = () => { page = 1; render(); };
+$('sort').onchange = () => { page = 1; render(); };
+
+$('reset').onclick = () => {
+  $('q').value = '';
+  $('prov').value = '';
+  $('kind').value = '';
+  $('sort').value = 'az';
+  syncCities();
+  $('city').value = '';
+  page = 1;
+  render();
+};
+
+$('fileInput').onchange = async e => {
+  const file = e.target.files?.[0];
+  if (!file) return;
+  try {
+    parseExcel(await file.arrayBuffer());
+  } catch (err) {
+    alert(err.message);
+  }
+};
+
+init();
+</script>
+</body>
+</html>
