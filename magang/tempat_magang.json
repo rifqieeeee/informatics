@@ -1,0 +1,592 @@
+[
+  {
+    "id": "MAG-001",
+    "nama_instansi": "Badan Pengusahaan Batam (BP Batam)",
+    "kota_kabupaten": "Batam",
+    "provinsi": "Kepulauan Riau",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-002",
+    "nama_instansi": "Badan Pusat Statistik Kota Surabaya",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 4,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-003",
+    "nama_instansi": "Bagian Administrasi Pembangunan Sekretariat Daerah Kabupaten Sidoarjo",
+    "kota_kabupaten": "Kabupaten Sidoarjo",
+    "provinsi": "Jawa Timur",
+    "alamat": "Jl. Gubernur Suryo No. 1, Gajah Timur, Magersari, Sidoarjo 61212",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-004",
+    "nama_instansi": "Bagian Pengadaan Barang dan Jasa Sekretariat Daerah Kabupaten Magetan",
+    "kota_kabupaten": "Kabupaten Magetan",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-005",
+    "nama_instansi": "Balai Besar Penjaminan Mutu Pendidikan Provinsi Jawa Timur",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 2,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-006",
+    "nama_instansi": "Balai Besar Veteriner Farma",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-007",
+    "nama_instansi": "Balai Pengembangan Sumber Daya Manusia dan Penelitian Komunikasi dan Informatika Surabaya",
+    "kota_kabupaten": "Kabupaten Sidoarjo",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 2,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-008",
+    "nama_instansi": "Bappeda Kabupaten Gresik",
+    "kota_kabupaten": "Kabupaten Gresik",
+    "provinsi": "Jawa Timur",
+    "alamat": "Jl. Dr. Wahidin Sudiro Husodo No. 245, Gresik 61124",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 2,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-009",
+    "nama_instansi": "CV DB Klik",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-010",
+    "nama_instansi": "CV Elmech Technology",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "Jl. Raya Putra Bangsa III No. 2-A Blok A, Medokan Ayu, Rungkut, Surabaya 60295",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-011",
+    "nama_instansi": "CV Fiesto Informatika Indonesia",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-012",
+    "nama_instansi": "CV Survey Global Network",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "Jl. Sidosermo Airdas No. 9, Sidosermo, Wonocolo, Surabaya",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 2,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-013",
+    "nama_instansi": "Dinas Komunikasi dan Informatika Kabupaten Bangkalan",
+    "kota_kabupaten": "Kabupaten Bangkalan",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-014",
+    "nama_instansi": "Dinas Komunikasi dan Informatika Kabupaten Bojonegoro",
+    "kota_kabupaten": "Kabupaten Bojonegoro",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-015",
+    "nama_instansi": "Dinas Komunikasi dan Informatika Kabupaten Sidoarjo",
+    "kota_kabupaten": "Kabupaten Sidoarjo",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-016",
+    "nama_instansi": "Dinas Komunikasi dan Informatika Kabupaten Trenggalek",
+    "kota_kabupaten": "Kabupaten Trenggalek",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-017",
+    "nama_instansi": "Dinas Komunikasi dan Informatika Kota Madiun",
+    "kota_kabupaten": "Kota Madiun",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-018",
+    "nama_instansi": "Dinas Komunikasi dan Informatika Kota Surabaya",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "Jl. Jimerto No. 25–27 Lantai V",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 6,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-019",
+    "nama_instansi": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 2,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-020",
+    "nama_instansi": "Dinas Pekerjaan Umum Bina Marga Provinsi Jawa Timur",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 3,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-021",
+    "nama_instansi": "Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Kabupaten Sidoarjo",
+    "kota_kabupaten": "Kabupaten Sidoarjo",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-022",
+    "nama_instansi": "Diskominfo (unit belum teridentifikasi)",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 2,
+    "catatan": "Dua entri generik; belum dapat dipastikan kota atau provinsi. Jangan tampilkan sebelum verifikasi."
+  },
+  {
+    "id": "MAG-023",
+    "nama_instansi": "Distrik Navigasi Tipe A Kelas I Tanjung Perak",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "Jl. Perak Barat 435A, Surabaya 60165",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-024",
+    "nama_instansi": "DOT Indonesia",
+    "kota_kabupaten": "Malang",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-025",
+    "nama_instansi": "DP3APPKB Kota Surabaya",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-026",
+    "nama_instansi": "Kepolisian Daerah Jawa Timur",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "Jl. Ahmad Yani No. 116, Gayungan, Surabaya 60231",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 2,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-027",
+    "nama_instansi": "NF Academy (PT Nurul Fikri Cipta Inovasi)",
+    "kota_kabupaten": "Jakarta Selatan",
+    "provinsi": "DKI Jakarta",
+    "alamat": "Jl. Lenteng Agung Raya No. 20C, Srengseng Sawah, Jagakarsa, Jakarta Selatan 12640",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-028",
+    "nama_instansi": "PLN UP3 Surabaya Selatan",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "BUMN/Grup BUMN",
+    "jumlah_entri_asal": 2,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-029",
+    "nama_instansi": "PT Agrodana Futures",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 3,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-030",
+    "nama_instansi": "PT Angkasa Pura I (Persero) – Kantor Cabang Surabaya",
+    "kota_kabupaten": "Kabupaten Sidoarjo",
+    "provinsi": "Jawa Timur",
+    "alamat": "Jl. Juanda, Segoro Tambak, Sedati, Sidoarjo 61253",
+    "jenis_instansi": "BUMN/Grup BUMN",
+    "jumlah_entri_asal": 2,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-031",
+    "nama_instansi": "PT Arka Data Pratama",
+    "kota_kabupaten": "Jakarta",
+    "provinsi": "DKI Jakarta",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-032",
+    "nama_instansi": "PT Asuransi Sinar Mas",
+    "kota_kabupaten": "Jakarta Pusat",
+    "provinsi": "DKI Jakarta",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 2,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-033",
+    "nama_instansi": "PT Bank Kalimantan Tengah",
+    "kota_kabupaten": "Palangka Raya",
+    "provinsi": "Kalimantan Tengah",
+    "alamat": "",
+    "jenis_instansi": "BUMD",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-034",
+    "nama_instansi": "PT Ciomas Adisatwa",
+    "kota_kabupaten": "Kabupaten Sidoarjo",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-035",
+    "nama_instansi": "PT Cipta Kridatama",
+    "kota_kabupaten": "Binuang",
+    "provinsi": "",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": "Provinsi dan kabupaten Binuang belum terverifikasi."
+  },
+  {
+    "id": "MAG-036",
+    "nama_instansi": "PT Eloda Mitra",
+    "kota_kabupaten": "Kabupaten Sidoarjo",
+    "provinsi": "Jawa Timur",
+    "alamat": "Komplek Industri & Pergudangan Sinar Buduran 1 Blok B1–B6, Prasung, Buduran, Sidoarjo 61252",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 4,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-037",
+    "nama_instansi": "PT Golden Box Indonesia",
+    "kota_kabupaten": "Kabupaten Gresik",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-038",
+    "nama_instansi": "PT Graha Sarana Duta",
+    "kota_kabupaten": "Jakarta Pusat",
+    "provinsi": "DKI Jakarta",
+    "alamat": "",
+    "jenis_instansi": "Anak Perusahaan BUMN",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-039",
+    "nama_instansi": "PT Indo Bismar",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 2,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-040",
+    "nama_instansi": "PT Len Industri (Persero)",
+    "kota_kabupaten": "Bandung",
+    "provinsi": "Jawa Barat",
+    "alamat": "",
+    "jenis_instansi": "BUMN/Grup BUMN",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-041",
+    "nama_instansi": "PT Lintas Data Prima",
+    "kota_kabupaten": "Madiun",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-042",
+    "nama_instansi": "PT Midtou Aryacom Futures",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-043",
+    "nama_instansi": "PT Multi Spunindo Jaya Tbk",
+    "kota_kabupaten": "Kabupaten Sidoarjo",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-044",
+    "nama_instansi": "PT Otak Kanan",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-045",
+    "nama_instansi": "PT Our Digital Creative",
+    "kota_kabupaten": "Kediri",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-046",
+    "nama_instansi": "PT PAL",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "BUMN/Grup BUMN",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-047",
+    "nama_instansi": "PT Petro Karya Niaga",
+    "kota_kabupaten": "Kabupaten Gresik",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-048",
+    "nama_instansi": "PT PLN (Persero) UP2D Jawa Timur",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "Jl. Embong Wungu No. 4, Surabaya",
+    "jenis_instansi": "BUMN/Grup BUMN",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-049",
+    "nama_instansi": "PT RNET Mitra Sentosa",
+    "kota_kabupaten": "Kabupaten Bojonegoro",
+    "provinsi": "Jawa Timur",
+    "alamat": "Jl. Lumpang Kenteng RT 04 RW 02, Mlinjeng, Sumberrejo, Bojonegoro 62191",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 2,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-050",
+    "nama_instansi": "PT Samudra Sport Komplek",
+    "kota_kabupaten": "Kabupaten Gresik",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 2,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-051",
+    "nama_instansi": "PT Sumur Batu",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-052",
+    "nama_instansi": "PT Sura Indah Wood Industries (SIWI)",
+    "kota_kabupaten": "Kabupaten Gresik",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-053",
+    "nama_instansi": "PT Swabina Gatra",
+    "kota_kabupaten": "Kabupaten Gresik",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-054",
+    "nama_instansi": "PT Telkom Akses Wilayah Madiun",
+    "kota_kabupaten": "Kota Madiun",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Anak Perusahaan BUMN",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-055",
+    "nama_instansi": "PT Telkom Indonesia – Madiun",
+    "kota_kabupaten": "Madiun",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "BUMN/Grup BUMN",
+    "jumlah_entri_asal": 2,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-056",
+    "nama_instansi": "PT Telkom Indonesia – Surabaya",
+    "kota_kabupaten": "Surabaya",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "BUMN/Grup BUMN",
+    "jumlah_entri_asal": 4,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-057",
+    "nama_instansi": "PT Vinix Seven Aurum (VINIX7)",
+    "kota_kabupaten": "Kabupaten Sleman",
+    "provinsi": "DI Yogyakarta",
+    "alamat": "",
+    "jenis_instansi": "Swasta",
+    "jumlah_entri_asal": 6,
+    "catatan": "Lokasi Sleman mengikuti entri paling spesifik."
+  },
+  {
+    "id": "MAG-058",
+    "nama_instansi": "Pusat Data dan Teknologi Informasi Kementerian Pekerjaan Umum",
+    "kota_kabupaten": "Jakarta Selatan",
+    "provinsi": "DKI Jakarta",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  },
+  {
+    "id": "MAG-059",
+    "nama_instansi": "RSUD dr. H. Slamet Martodirdjo",
+    "kota_kabupaten": "Kabupaten Pamekasan",
+    "provinsi": "Jawa Timur",
+    "alamat": "",
+    "jenis_instansi": "Instansi Pemerintah",
+    "jumlah_entri_asal": 1,
+    "catatan": ""
+  }
+]
