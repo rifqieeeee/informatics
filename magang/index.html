@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Link Magang TI</title>
+<style>
+:root{--sky:#0a84c1;--sky-dark:#066290;--cyan:#e1f6fc;--gold:#ffc52d;--ink:#173d50;--muted:#56717e;--line:#d3e8ef;--bg:#f3faff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Segoe UI",system-ui,sans-serif}
+.magang-wrap{max-width:960px;margin:auto}
+.magang-header{background:linear-gradient(110deg,#0079bd,#09a9d9 60%,#3fcad8);border-bottom:5px solid var(--gold);color:white;padding:48px 24px 72px}
+.magang-header h1{margin:10px 0 8px;font-size:clamp(30px,5vw,44px);line-height:1.15;letter-spacing:-.8px}
+.magang-header p{margin:0;color:#e5f8ff;max-width:580px}
+.magang-label{display:inline-block;background:var(--gold);color:#4d3b00;padding:4px 12px;border-radius:99px;font-size:12px;font-weight:700}
+.magang-main{padding:0 20px 40px}
+.magang-links{position:relative;margin-top:-32px;display:grid;gap:12px}
+.magang-card{display:flex;align-items:center;gap:18px;padding:20px;background:white;border:1px solid var(--line);border-left:4px solid #14a9df;border-radius:12px;text-decoration:none;color:var(--ink);box-shadow:0 4px 14px rgba(3,100,140,.06);transition:transform .18s,border-color .18s,box-shadow .18s}
+.magang-card:hover{transform:translateY(-2px);border-color:#8fd3ee;border-left-color:var(--gold);box-shadow:0 6px 20px rgba(3,100,140,.12)}
+.magang-card:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.magang-icon{width:54px;height:54px;flex:0 0 54px;display:grid;place-items:center;background:var(--cyan);color:var(--sky-dark);border-radius:12px}
+.magang-icon svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.magang-copy{flex:1;min-width:0}
+.magang-copy h2{margin:0 0 3px;font-size:17px;line-height:1.4;color:#14465a}
+.magang-copy p{margin:0;color:var(--muted);font-size:14px}
+.magang-arrow{color:var(--sky-dark);background:var(--cyan);border-radius:50%;width:32px;height:32px;flex:0 0 32px;display:grid;place-items:center;font-size:20px}
+.magang-card:hover .magang-arrow{background:var(--gold);color:#4d3b00}
+.magang-footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px;border-top:1px solid var(--line)}
+@media(max-width:540px){.magang-header{padding:32px 20px 60px}.magang-card{padding:15px 12px;gap:12px}.magang-icon{width:44px;height:44px;flex-basis:44px}.magang-copy h2{font-size:16px}.magang-copy p{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.magang-card{transition:none}.magang-card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="magang-header"><div class="magang-wrap">
+<span class="magang-label">S1 Teknik Informatika · UNESA</span>
+<h1>One Link Magang TI</h1>
+<p>Satu pintu akses informasi, dokumen, dan layanan administrasi magang mahasiswa Teknik Informatika.</p>
+</div></header>
+<main class="magang-main"><div class="magang-wrap"><nav class="magang-links" aria-label="Layanan magang">
+<!-- Ganti setiap href dengan URL layanan yang sebenarnya. -->
+<a class="magang-card" href="pendaftaran.html"><span class="magang-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/></svg></span><div class="magang-copy"><h2>Pendaftaran Surat Pengantar</h2><p>Ajukan surat pengantar untuk keperluan pendaftaran magang.</p></div><span class="magang-arrow" aria-hidden="true">&#8594;</span></a>
+<a class="magang-card" href="dokumen-kerja-sama.html"><span class="magang-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h7l2 2h9v11H3zM3 7V4h7l2 3h7v2M8 14h8M8 17h5"/></svg></span><div class="magang-copy"><h2>Dokumen Kerja Sama</h2><p>Akses dokumen dan informasi kerja sama dengan mitra magang.</p></div><span class="magang-arrow" aria-hidden="true">&#8594;</span></a>
+<a class="magang-card" href="proposal-pedoman.html"><span class="magang-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5C8 2 4 3 2 4v15c4-2 7-1 10 1 3-2 6-3 10-1V4c-2-1-6-2-10 1zM12 5v15"/></svg></span><div class="magang-copy"><h2>Proposal dan Pedoman Magang</h2><p>Akses template proposal, panduan, dan ketentuan pelaksanaan magang.</p></div><span class="magang-arrow" aria-hidden="true">&#8594;</span></a>
+<a class="magang-card" href="lokasi-magang.html"><span class="magang-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div class="magang-copy"><h2>List Lokasi Magang</h2><p>Temukan referensi tempat magang berdasarkan instansi dan lokasi.</p></div><span class="magang-arrow" aria-hidden="true">&#8594;</span></a>
+<a class="magang-card" href="faq.html"><span class="magang-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2c-2 1-2 2-2 3M12 17h.01"/></svg></span><div class="magang-copy"><h2>FAQ</h2><p>Temukan jawaban atas pertanyaan umum seputar magang.</p></div><span class="magang-arrow" aria-hidden="true">&#8594;</span></a>
+</nav></div></main>
+<footer class="magang-footer">Program Studi S1 Teknik Informatika<br>Universitas Negeri Surabaya</footer>
+</body>
+</html>
